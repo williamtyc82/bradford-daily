@@ -1,0 +1,34 @@
+@import "tailwindcss";
+
+@plugin "@tailwindcss/forms";
+@plugin "@tailwindcss/typography";
+
+@theme {
+  --color-primary: #003399;
+  --color-primary-dark: #002266;
+  --color-secondary: #FF6D00;
+  --color-secondary-dark: #CC5500;
+  --color-background-light: #F8FAFC; 
+  --color-background-dark: #0F172A;
+  --color-surface-light: #FFFFFF;
+  --color-surface-dark: #1E293B;
+  --color-text-light: #0F172A;
+  --color-text-dark: #F8FAFC;
+  --color-text-muted-light: #64748B;
+  --color-text-muted-dark: #94A3B8;
+  --color-border-light: #E2E8F0;
+  --color-border-dark: #334155;
+  --font-display: "Inter", sans-serif;
+  --font-sans: "Inter", sans-serif;
+  
+  --radius-xl: 0.75rem;
+  --radius-2xl: 1rem;
+}
+
+@custom-variant dark (&:is(.dark *));
+
+@layer base {
+  body {
+    @apply bg-background-light dark:bg-background-dark text-text-light dark:text-text-dark font-sans antialiased min-h-screen flex flex-col transition-colors duration-200;
+  }
+}
